@@ -1,10 +1,6 @@
 ![Notebook library — 14 experiments](./cover.svg)
 
-**[Open Colab](https://colab.research.google.com/) · [Start with Iris](Iris%20DT%20Classifier.ipynb) · [Run instructions](#run-a-notebook)**
-
----
-
-Fourteen Python notebooks grouped by method. Start with [Iris DT Classifier](Iris%20DT%20Classifier.ipynb) for a small classification example.
+**First notebook to open:** [Iris DT Classifier](Iris%20DT%20Classifier.ipynb). For a second example, try [the Titanic random forest](RF%20with%20titanic.ipynb) and compare how the two notebooks prepare their inputs.
 
 | Topic | Notebooks |
 | :--- | :--- |
@@ -15,7 +11,7 @@ Fourteen Python notebooks grouped by method. Start with [Iris DT Classifier](Iri
 | Probability | [Naive Bayes](Naive_Bayes.ipynb) |
 | Apple dataset | [Apple](Apple.ipynb) |
 
-## Run a notebook
+## Opening these in Colab
 
 Open [Google Colab](https://colab.research.google.com/), choose **File → Open notebook → GitHub** and search for `Mukilan029/GoogleColab`. Select a notebook and save a copy before editing.
 
