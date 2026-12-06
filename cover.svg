@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="Notebook library — 14 experiments">
+ <rect width="1200" height="292" rx="14" fill="#302016"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif">
+ <path d="M59 63h30" stroke="#ffba61" stroke-width="4"/>
+ <text x="104" y="70" fill="#ffba61" font-size="19" font-weight="bold" letter-spacing="3">14 EXPERIMENTS</text>
+ <text x="55" y="168" fill="#fffaf2" font-size="64" font-weight="bold" letter-spacing="-3">Notebook library</text>
+ <text x="60" y="228" fill="#e0e5e8" font-size="23" xml:space="preserve">Python   /   Google Colab</text>
+ </g>
+ <path d="M1056 57 h-242 a18 18 0 0 0 0 36 h242" fill="none" stroke="#ffba61" stroke-width="3" opacity="1" stroke-linecap="round"/><polyline points="820,75 908,75" stroke="#ffba61" stroke-width="5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1030" cy="75" r="5" fill="#ffe2ac"/><path d="M1044 101 h-242 a18 18 0 0 0 0 36 h242" fill="none" stroke="#ffe2ac" stroke-width="3" opacity="1" stroke-linecap="round"/><polyline points="808,119 918,119" stroke="#ffba61" stroke-width="5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1018" cy="119" r="5" fill="#ffe2ac"/><path d="M1032 145 h-242 a18 18 0 0 0 0 36 h242" fill="none" stroke="#ffe2ac" stroke-width="3" opacity="1" stroke-linecap="round"/><polyline points="796,163 928,163" stroke="#ffba61" stroke-width="5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1006" cy="163" r="5" fill="#ffe2ac"/><path d="M1020 189 h-242 a18 18 0 0 0 0 36 h242" fill="none" stroke="#ffe2ac" stroke-width="3" opacity="1" stroke-linecap="round"/><polyline points="784,207 938,207" stroke="#ffba61" stroke-width="5" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="994" cy="207" r="5" fill="#ffe2ac"/>
+</svg>

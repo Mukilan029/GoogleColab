@@ -1,4 +1,8 @@
-# Machine learning notebooks
+![Notebook library — 14 experiments](./cover.svg)
+
+**[Open Colab](https://colab.research.google.com/) · [Start with Iris](Iris%20DT%20Classifier.ipynb) · [Run instructions](#run-a-notebook)**
+
+---
 
 Fourteen Python notebooks grouped by method. Start with [Iris DT Classifier](Iris%20DT%20Classifier.ipynb) for a small classification example.
 
