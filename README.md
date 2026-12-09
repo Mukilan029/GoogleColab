@@ -1,6 +1,6 @@
 ![Notebook library — 14 experiments](./cover.svg)
 
-**First notebook to open:** [Iris DT Classifier](Iris%20DT%20Classifier.ipynb). For a second example, try [the Titanic random forest](RF%20with%20titanic.ipynb) and compare how the two notebooks prepare their inputs.
+Start with the [Iris decision tree](Iris%20DT%20Classifier.ipynb) for an offline example. To compare classifiers on the same data, run [Naive Bayes](Naive_Bayes.ipynb) and [the random forest](RF%20with%20titanic.ipynb) on the Titanic passenger list. Both use the same 80/20 split and random seed.
 
 | Topic | Notebooks |
 | :--- | :--- |
@@ -15,6 +15,8 @@
 
 Open [Google Colab](https://colab.research.google.com/), choose **File → Open notebook → GitHub** and search for `Mukilan029/GoogleColab`. Select a notebook and save a copy before editing.
 
-Check the first data-loading cell for local paths or mounted Drive files. This repository contains notebooks only. Supply the matching dataset before running the remaining cells.
+The two Titanic exercises and the loan example fetch CSV files from GitHub. The other notebooks use built-in datasets or small examples defined in code.
 
-When comparing classifiers, keep the test split fixed and record which classes each model confuses.
+## Run locally
+
+Install the notebook dependencies with `python -m pip install jupyterlab pandas numpy matplotlib scikit-learn`. Run `jupyter lab`, open an exercise and choose **Restart Kernel and Run All Cells**. Each notebook starts with its own imports.
